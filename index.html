@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Simulasi Lampu Lalu Lintas</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="kontainer">
+    <h2>Simulasi Lampu Lalu Lintas</h2>
+
+    <div class="lampu-traffic">
+      <div id="lampu-merah"  class="lampu merah"></div>
+      <div id="lampu-kuning" class="lampu kuning"></div>
+      <div id="lampu-hijau"  class="lampu hijau"></div>
+    </div>
+
+    <div class="kontrol">
+      <button id="mulai"     class="tombol">Mulai Otomatis</button>
+      <button id="berhenti"  class="tombol">Berhenti</button>
+    </div>
+
+    <div class="kontrol-manual">
+      <button id="btn-merah"  class="tombol manual">Merah</button>
+      <button id="btn-kuning" class="tombol manual">Kuning</button>
+      <button id="btn-hijau"  class="tombol manual">Hijau</button>
+    </div>
+
+    <p id="status">Status: Mati</p>
+  </div>
+
+  <script src="traffic.js"></script>
+</body>
+</html>
